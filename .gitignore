@@ -1,0 +1,13 @@
+node_modules/
+vendor/
+target/
+dist/
+.next/
+.angular/
+.dart_tool/
+build/
+.expo/
+.env
+.env.local
+.idea/
+.vscode/
